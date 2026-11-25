@@ -51,4 +51,4 @@ Replace the monolithic gNB from Lab 3 with a split gNB-CU and gNB-DU. Capture an
     - Goal:
 Using the supplied UE log, gNB log and MAC-NR PCAP from one successful OAI run, reconstruct how a UE goes from cell search and initial synchronization through MIB/SIB1, the 4-step Random Access (Msg1–Msg4) and RRCSetupComplete to RRC_CONNECTED, and draw the Initial Access MSC.
     - delivery: [陳祥寧 Lab5](https://github.com/JackChen1517/WC-2026-M11502284-Jack/blob/main/lab5/lab5_report.md)
-    -  [ ] Peer review : Vote the Top3 (DL: 23:59, Dec. 2)
+    -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSfpKvx7YearQIE6tBgbepTxCc5qGPC8sktOcpu58qNb8HB_iA/viewform) (DL: 23:59, Dec. 2)

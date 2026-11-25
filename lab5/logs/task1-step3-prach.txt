@@ -1,0 +1,3 @@
+79:[NR_MAC] [UE 0] selected PRACH occasion: start_symbol 4 fdm 0 slot 19 format 162
+80:[NR_MAC] PRACH scheduler: Selected RO Frame 553, Slot 19, Symbol 4, Fdm 0
+81:[PHY]    PRACH [UE 0] in frame.slot 553.19, placing PRACH in position 2828, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 3, first_nonzero_root_idx 0, preambleIndex = 16

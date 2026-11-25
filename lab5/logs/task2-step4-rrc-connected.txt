@@ -1,0 +1,4 @@
+87:[NR_MAC] [UE 0][555.10][RAPROC] 4-Step RA procedure succeeded. CBRA: Contention Resolution is successful.
+88:[NR_RRC] [UE 0] RNTI 0xf21e [RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+90:[NR_RRC] [UE 0] RNTI 0xf21e State = NR_RRC_CONNECTED
+93:[NR_RRC] [UE 0] RNTI 0xf21e [RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes33)

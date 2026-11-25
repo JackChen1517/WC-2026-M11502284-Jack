@@ -1,0 +1,2 @@
+56:[NR_PHY] Starting cell search with center freq: 3619200000, bandwidth: 106. Scanning for 1 number of GSCN.
+63:[PHY]    Initial sync successful, PCI: 0

@@ -44,3 +44,11 @@ In this lab, you will deploy your own 5G Standalone (SA) network using OpenAirIn
 Replace the monolithic gNB from Lab 3 with a split gNB-CU and gNB-DU. Capture and analyze both F1-C (F1AP over SCTP) and F1-U (GTP-U over UDP) in a single PCAP file. Verify that the UE can still establish a PDU session and reach the external data network.
     - delivery: [陳祥寧 Lab4](https://github.com/JackChen1517/WC-2026-M11502284-Jack/blob/main/lab4/lab4_report.md)
     -  [ ] Peer review : [Vote the Top3](https://forms.gle/dZknk7FfgeMVy5gW8) (DL: 23:59, Nov. 25)
+
+- **LAB5 : From Initial Access to RRC Connection Setup**
+    -  Assignment Information: [Lab5](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab5/Lab5.md)
+    -  **Deadline : 12:00, Nov. 30**
+    - Goal:
+Using the supplied UE log, gNB log and MAC-NR PCAP from one successful OAI run, reconstruct how a UE goes from cell search and initial synchronization through MIB/SIB1, the 4-step Random Access (Msg1–Msg4) and RRCSetupComplete to RRC_CONNECTED, and draw the Initial Access MSC.
+    - delivery: [陳祥寧 Lab5](https://github.com/JackChen1517/WC-2026-M11502284-Jack/blob/main/lab5/lab5_report.md)
+    -  [ ] Peer review : Vote the Top3 (DL: 23:59, Dec. 2)

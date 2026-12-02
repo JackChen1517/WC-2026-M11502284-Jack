@@ -1,0 +1,7 @@
+208:[NR_PHY] [RAPROC] 287.4 Initiating RA procedure with preamble 53, energy 40.2 dB (I0 0, thres 150), delay 0 start symbol 6 freq index 0
+210:[NR_MAC] UE 43b7: Msg3 scheduled at 292.9 (288.1 TDA 0) start 0 RBs 8
+211:[NR_MAC] UE 43b7: 288.1 Generating RA-Msg2 DCI, RA RNTI 0x3f, state 1, preamble_index(RAPID) 53, timing_offset = 0 (estimated distance 0.0 [m])
+212:[NR_MAC]  292. 9 PUSCH with TC_RNTI 0x43b7 received correctly
+220:[NR_RRC] [DL] (cellID bc614e, UE ID 1 RNTI 43b7) Send RRC Setup
+222:[NR_MAC]  298. 4 UE 43b7: Received Ack of Msg4. CBRA procedure succeeded (UE Connected)
+224:[NR_RRC] [UL] (cellID bc614e, UE ID 1 RNTI 43b7) Received RRCSetupComplete (RRC_CONNECTED reached)

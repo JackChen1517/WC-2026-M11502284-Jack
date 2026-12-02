@@ -1,0 +1,1 @@
+Dec 02 00:59:53 ubuntu kernel: UL__actor[43885]: segfault at 20 ip 00005596195d23ba sp 00007f0197d8faa0 error 4 in nr-uesoftmodem[55961939c000+250000]

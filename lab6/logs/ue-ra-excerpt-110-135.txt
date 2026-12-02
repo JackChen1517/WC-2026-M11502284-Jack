@@ -1,0 +1,26 @@
+[NR_RRC] [UE 0] 273:0 Decoding SI
+[NR_RRC] Found SIB19
+[NR_RRC] Epoch frame 273 ahead by 0 frames
+[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:3000 ms
+[PHY]    k_offset = 40 ms (40 slots), total_ta_ms = 37.648394 ms, total_ta_drift = -92.171622 µs/s, total_ta_drift_variant = 0.044296 µs/s², ms_since_epoch = 44 ms, computed timing_advance = 289108 samples
+[MAC]    Initialization of 4-Step CBRA procedure
+[NR_MAC] PRACH scheduler: Selected RO Frame 273, Slot 4, Symbol 4, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 273.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+[MAC]    [UE 0] RAR reception failed
+[NR_MAC] PRACH scheduler: Selected RO Frame 287, Slot 4, Symbol 6, Fdm 0
+[PHY]    PRACH [UE 0] in frame.slot 287.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 53
+[PHY]    [UE 0] RAR-Msg2 decoded
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got BI RAR subPDU 5 ms
+[NR_MAC] [UE 0][RAPROC][RA-RNTI 003f] Got RAPID RAR subPDU
+[NR_MAC] [UE 0][RAPROC][288.1] Found RAR with the intended RAPID 53
+[MAC]    received TA command 31
+[NR_MAC] [RAPROC][292.9] RA-Msg3 transmitted
+[MAC]    [UE 0][293.8][RAPROC] 4-Step RA procedure succeeded. CBRA: Contention Resolution is successful.
+[NR_RRC] [UE0][RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+[RLC]    Added srb 1 to UE 0
+[NR_RRC] State = NR_RRC_CONNECTED
+[NAS]    Generate Initial NAS Message: Registration Request
+[NAS]    [UE 0] Received NR_NAS_CONN_ESTABLISH_IND: asCause 0
+[NR_RRC] [UE 0][RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes32)
+[MAC]    [UE 0] Applying CellGroupConfig from gNodeB
+[HW]     Satellite orbit: time -383.663027 s, Position = (0.000000, -2816980.738204, 6384019.731375), Velocity = (0.000000, 6914.738423, 3051.163024)

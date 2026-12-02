@@ -52,3 +52,9 @@ Replace the monolithic gNB from Lab 3 with a split gNB-CU and gNB-DU. Capture an
 Using the supplied UE log, gNB log and MAC-NR PCAP from one successful OAI run, reconstruct how a UE goes from cell search and initial synchronization through MIB/SIB1, the 4-step Random Access (Msg1–Msg4) and RRCSetupComplete to RRC_CONNECTED, and draw the Initial Access MSC.
     - delivery: [陳祥寧 Lab5](https://github.com/JackChen1517/WC-2026-M11502284-Jack/blob/main/lab5/lab5_report.md)
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSfpKvx7YearQIE6tBgbepTxCc5qGPC8sktOcpu58qNb8HB_iA/viewform) (DL: 23:59, Dec. 2)
+
+- **LAB6 : NTN Initial Access and RRC Connection Setup**
+    -  Assignment Information: [Lab6](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab6/Lab6.md)
+    - Goal:
+Use the OAI RFsimulator with a transparent LEO satellite channel model to observe how a UE synchronizes under long propagation delay and Doppler shift, reads MIB/SIB1/SIB19, completes Random Access (Msg1–Msg4) and reaches RRC_CONNECTED, then compare the NTN procedure with the terrestrial one from Lab 5.
+    - delivery: [陳祥寧 Lab6](https://github.com/JackChen1517/WC-2026-M11502284-Jack/blob/main/lab6/lab6_report.md)

@@ -1,0 +1,10 @@
+70:SAT_LEO_TRANS: satellite orbit height 600.000000 km
+71:[OCM]    Model rfsimu_channel_enB0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+75:SAT_LEO_TRANS: satellite orbit height 600.000000 km
+76:[OCM]    Model rfsimu_channel_ue0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+78:[HW]     propagation delay 20.000000 ms, 153600 samples
+86:[HW]     Downlink delay 18.885125 ms, Doppler shift SAT->UE 57.341459 kHz
+88:[HW]     Downlink delay 18.839039 ms, Doppler shift SAT->UE 57.341425 kHz
+99:[PHY]    Initial sync successful, PCI: 0
+136:[HW]     Downlink delay 18.792917 ms, Doppler shift SAT->UE 57.341324 kHz
+141:[HW]     Downlink delay 18.746830 ms, Doppler shift SAT->UE 57.341154 kHz

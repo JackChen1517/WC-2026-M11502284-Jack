@@ -1,0 +1,4 @@
+116:[NR_MAC] PRACH scheduler: Selected RO Frame 273, Slot 4, Symbol 4, Fdm 0
+117:[PHY]    PRACH [UE 0] in frame.slot 273.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 8, first_nonzero_root_idx 0, preambleIndex = 33
+119:[NR_MAC] PRACH scheduler: Selected RO Frame 287, Slot 4, Symbol 6, Fdm 0
+120:[PHY]    PRACH [UE 0] in frame.slot 287.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 53

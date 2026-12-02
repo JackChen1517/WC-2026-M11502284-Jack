@@ -1,0 +1,92 @@
+70:SAT_LEO_TRANS: satellite orbit height 600.000000 km
+71:[OCM]    Model rfsimu_channel_enB0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+75:SAT_LEO_TRANS: satellite orbit height 600.000000 km
+76:[OCM]    Model rfsimu_channel_ue0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+78:[HW]     propagation delay 20.000000 ms, 153600 samples
+86:[HW]     Downlink delay 18.885125 ms, Doppler shift SAT->UE 57.341459 kHz
+88:[HW]     Downlink delay 18.839039 ms, Doppler shift SAT->UE 57.341425 kHz
+99:[PHY]    Initial sync successful, PCI: 0
+104:[NR_RRC] SIB1 decoded
+111:[NR_RRC] Found SIB19
+127:[MAC]    [UE 0][293.8][RAPROC] 4-Step RA procedure succeeded. CBRA: Contention Resolution is successful.
+128:[NR_RRC] [UE0][RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+130:[NR_RRC] State = NR_RRC_CONNECTED
+133:[NR_RRC] [UE 0][RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes32)
+136:[HW]     Downlink delay 18.792917 ms, Doppler shift SAT->UE 57.341324 kHz
+141:[HW]     Downlink delay 18.746830 ms, Doppler shift SAT->UE 57.341154 kHz
+146:[HW]     Downlink delay 18.700700 ms, Doppler shift SAT->UE 57.340915 kHz
+148:[NR_RRC] Found SIB19
+153:[HW]     Downlink delay 18.654571 ms, Doppler shift SAT->UE 57.340607 kHz
+158:[HW]     Downlink delay 18.608442 ms, Doppler shift SAT->UE 57.340228 kHz
+163:[HW]     Downlink delay 18.562313 ms, Doppler shift SAT->UE 57.339780 kHz
+165:[NR_RRC] Found SIB19
+173:[HW]     Downlink delay 18.516185 ms, Doppler shift SAT->UE 57.339260 kHz
+178:[HW]     Downlink delay 18.470057 ms, Doppler shift SAT->UE 57.338669 kHz
+181:[HW]     Downlink delay 18.423930 ms, Doppler shift SAT->UE 57.338005 kHz
+186:[NR_RRC] Found SIB19
+191:[HW]     Downlink delay 18.377803 ms, Doppler shift SAT->UE 57.337269 kHz
+196:[HW]     Downlink delay 18.331677 ms, Doppler shift SAT->UE 57.336460 kHz
+202:[HW]     Downlink delay 18.285554 ms, Doppler shift SAT->UE 57.335577 kHz
+204:[NR_RRC] Found SIB19
+212:[HW]     Downlink delay 18.239472 ms, Doppler shift SAT->UE 57.334621 kHz
+214:[HW]     Downlink delay 18.193348 ms, Doppler shift SAT->UE 57.333589 kHz
+219:[HW]     Downlink delay 18.147225 ms, Doppler shift SAT->UE 57.332481 kHz
+224:[NR_RRC] Found SIB19
+229:[HW]     Downlink delay 18.101103 ms, Doppler shift SAT->UE 57.331297 kHz
+234:[HW]     Downlink delay 18.054982 ms, Doppler shift SAT->UE 57.330036 kHz
+237:[HW]     Downlink delay 18.008861 ms, Doppler shift SAT->UE 57.328698 kHz
+242:[NR_RRC] Found SIB19
+247:[HW]     Downlink delay 17.962742 ms, Doppler shift SAT->UE 57.327282 kHz
+253:[HW]     Downlink delay 17.916625 ms, Doppler shift SAT->UE 57.325788 kHz
+258:[HW]     Downlink delay 17.870508 ms, Doppler shift SAT->UE 57.324214 kHz
+261:[NR_RRC] Found SIB19
+269:[HW]     Downlink delay 17.824392 ms, Doppler shift SAT->UE 57.322560 kHz
+271:[HW]     Downlink delay 17.778282 ms, Doppler shift SAT->UE 57.320826 kHz
+277:[HW]     Downlink delay 17.732212 ms, Doppler shift SAT->UE 57.319013 kHz
+282:[NR_RRC] Found SIB19
+287:[HW]     Downlink delay 17.686101 ms, Doppler shift SAT->UE 57.317116 kHz
+293:[HW]     Downlink delay 17.639991 ms, Doppler shift SAT->UE 57.315136 kHz
+296:[HW]     Downlink delay 17.593883 ms, Doppler shift SAT->UE 57.313073 kHz
+301:[NR_RRC] Found SIB19
+306:[HW]     Downlink delay 17.547777 ms, Doppler shift SAT->UE 57.310926 kHz
+312:[HW]     Downlink delay 17.501673 ms, Doppler shift SAT->UE 57.308695 kHz
+317:[HW]     Downlink delay 17.455570 ms, Doppler shift SAT->UE 57.306378 kHz
+320:[NR_RRC] Found SIB19
+328:[HW]     Downlink delay 17.409469 ms, Doppler shift SAT->UE 57.303975 kHz
+331:[HW]     Downlink delay 17.363371 ms, Doppler shift SAT->UE 57.301486 kHz
+336:[HW]     Downlink delay 17.317274 ms, Doppler shift SAT->UE 57.298909 kHz
+342:[NR_RRC] Found SIB19
+347:[HW]     Downlink delay 17.271183 ms, Doppler shift SAT->UE 57.296243 kHz
+353:[HW]     Downlink delay 17.225133 ms, Doppler shift SAT->UE 57.293492 kHz
+359:[HW]     Downlink delay 17.179043 ms, Doppler shift SAT->UE 57.290647 kHz
+362:[NR_RRC] Found SIB19
+367:[HW]     Downlink delay 17.132955 ms, Doppler shift SAT->UE 57.287713 kHz
+372:[HW]     Downlink delay 17.086869 ms, Doppler shift SAT->UE 57.284687 kHz
+377:[HW]     Downlink delay 17.040786 ms, Doppler shift SAT->UE 57.281568 kHz
+382:[NR_RRC] Found SIB19
+387:[HW]     Downlink delay 16.994706 ms, Doppler shift SAT->UE 57.278357 kHz
+389:[HW]     Downlink delay 16.948628 ms, Doppler shift SAT->UE 57.275052 kHz
+394:[HW]     Downlink delay 16.902553 ms, Doppler shift SAT->UE 57.271652 kHz
+399:[NR_RRC] Found SIB19
+404:[HW]     Downlink delay 16.856481 ms, Doppler shift SAT->UE 57.268156 kHz
+410:[HW]     Downlink delay 16.810411 ms, Doppler shift SAT->UE 57.264565 kHz
+415:[HW]     Downlink delay 16.764348 ms, Doppler shift SAT->UE 57.260876 kHz
+417:[NR_RRC] Found SIB19
+422:[HW]     Downlink delay 16.718327 ms, Doppler shift SAT->UE 57.257092 kHz
+427:[HW]     Downlink delay 16.672266 ms, Doppler shift SAT->UE 57.253206 kHz
+432:[HW]     Downlink delay 16.626209 ms, Doppler shift SAT->UE 57.249220 kHz
+437:[NR_RRC] Found SIB19
+442:[HW]     Downlink delay 16.580155 ms, Doppler shift SAT->UE 57.245134 kHz
+445:[HW]     Downlink delay 16.534104 ms, Doppler shift SAT->UE 57.240945 kHz
+450:[HW]     Downlink delay 16.488057 ms, Doppler shift SAT->UE 57.236654 kHz
+456:[NR_RRC] Found SIB19
+461:[HW]     Downlink delay 16.442013 ms, Doppler shift SAT->UE 57.232259 kHz
+466:[HW]     Downlink delay 16.395973 ms, Doppler shift SAT->UE 57.227759 kHz
+471:[HW]     Downlink delay 16.349936 ms, Doppler shift SAT->UE 57.223154 kHz
+473:[HW]     Downlink delay 16.303903 ms, Doppler shift SAT->UE 57.218443 kHz
+475:[NR_RRC] Found SIB19
+484:[HW]     Downlink delay 16.257878 ms, Doppler shift SAT->UE 57.213623 kHz
+489:[HW]     Downlink delay 16.211895 ms, Doppler shift SAT->UE 57.208700 kHz
+494:[HW]     Downlink delay 16.165874 ms, Doppler shift SAT->UE 57.203662 kHz
+496:[NR_RRC] Found SIB19
+502:[HW]     Downlink delay 16.119857 ms, Doppler shift SAT->UE 57.198514 kHz

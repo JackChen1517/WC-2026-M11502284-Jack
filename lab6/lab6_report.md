@@ -404,6 +404,8 @@ Generating RRCSetupComplete   = line 133
 
 ### Step 1: Draw the NTN initial access MSC — 10 points
 
+Every piece of evidence below names the file it comes from: **`Lab6-NTN-ue.log`** and **`Lab6-NTN-gnb.log`** with a line number (as printed by the `grep -n` commands in Tasks 1–4), and **`Lab6-NTN-macnr.pcap`** with a Wireshark frame number (jump to it with `Ctrl+G`). All three files are in [`logs/`](logs/) and come from the same run.
+
 ![Lab 6 NTN Initial Access MSC: UE and gNB lifelines; LEO channel, cell search, MIB/SIB1/SIB19 broadcast, UE timing pre-compensation, failed PRACH #1, PRACH #2 preamble 53, RAR, Koffset gap, RRCSetupRequest, Contention Resolution + RRCSetup, UE NR_RRC_CONNECTED, RRCSetupComplete, RRC_CONNECTED on both ends; every step labelled with UE log line, gNB log line or Wireshark frame](images/task5-step1-ntn-msc.png)
 
 *Two lifelines (UE, gNB). Blue = downlink (dashed = broadcast), orange = uplink, red = failed attempt, green = UE state/action. The right column gives the evidence for every message; frame.slot is in brackets. Drawn with a Python/PIL script from the values in Tasks 1–4.*
@@ -413,39 +415,39 @@ Generating RRCSetupComplete   = line 133
 
 ```text
         UE                                                          gNB
-         |  (1) LEO channel SAT_LEO_TRANS 600 km, prop_delay 20 ms,   |   UE L70/L75/L78/L86
-         |      DL delay 18.885 ms, Doppler 57.341 kHz                |   gNB L118–L126
-         |  (2) [RRC_IDLE] cell search / initial sync, PCI 0          |   UE L99
-         |<======== (3a) MIB (BCH, broadcast) =======================|   WS #1
-         |<======== (3b) SIB1 (DL-SCH, SI-RNTI, TAC 40960) ===========|   WS #2, UE L104
-         |<======== (3c) SIB19 ntn-Config-r17 [273.0] ================|   WS #2592, UE L111
-         |  UE pre-compensates TA 37.648 ms, k_offset 40              |   UE L114
-         |- - - - - (4a) Msg1 PRACH #1 preamble 33 [273.4] - - -X     |   UE L117/L118 (not detected)
-         |--------- (4b) Msg1 PRACH #2 preamble 53 [287.4] --------->|   UE L120, gNB L208, WS #2609
-         |<-------- (5)  Msg2 RAR RAPID 53, TA 0, TC-RNTI 0x43b7 ----|   WS #2610, UE L124, gNB L211
+         |  (1) LEO channel SAT_LEO_TRANS 600 km, prop_delay 20 ms,   |   ue.log L70/75/78/86
+         |      DL delay 18.885 ms, Doppler 57.341 kHz                |   gnb.log L118–126
+         |  (2) [RRC_IDLE] cell search / initial sync, PCI 0          |   ue.log L99
+         |<======== (3a) MIB (BCH, broadcast) =======================|   pcap frame 1
+         |<======== (3b) SIB1 (DL-SCH, SI-RNTI, TAC 40960) ===========|   pcap frame 2, ue.log L104
+         |<======== (3c) SIB19 ntn-Config-r17 [273.0] ================|   pcap frame 2592, ue.log L111
+         |  UE pre-compensates TA 37.648 ms, k_offset 40              |   ue.log L114
+         |- - - - - (4a) Msg1 PRACH #1 preamble 33 [273.4] - - -X     |   ue.log L117/118 (not detected)
+         |--------- (4b) Msg1 PRACH #2 preamble 53 [287.4] --------->|   ue.log L120, gnb.log L208, pcap frame 2609
+         |<-------- (5)  Msg2 RAR RAPID 53, TA 0, TC-RNTI 0x43b7 ----|   pcap frame 2610, ue.log L124, gnb.log L211
          |              [288.1]                                       |
-         |          ... Koffset: Msg3 48 slots later ...              |   gNB L210
-         |--------- (6)  Msg3 RRCSetupRequest [292.9] -------------->|   WS #2617, UE L126, gNB L212
-         |<-------- (7)  Msg4 ContentionResolution + RRCSetup -------|   WS #2618, UE L127–L128, gNB L220
+         |          ... Koffset: Msg3 48 slots later ...              |   gnb.log L210
+         |--------- (6)  Msg3 RRCSetupRequest [292.9] -------------->|   pcap frame 2617, ue.log L126, gnb.log L212
+         |<-------- (7)  Msg4 ContentionResolution + RRCSetup -------|   pcap frame 2618, ue.log L127–128, gnb.log L220
          |              [293.8] txId 1, SRB1                          |
-         |  UE: State = NR_RRC_CONNECTED                              |   UE L130
-         |--------- (8)  RRCSetupComplete [309.0] (SRB1, txId 1) --->|   WS #2639, UE L133, gNB L224
-         |  (9) RRC_CONNECTED on both ends                            |   UE L130, gNB L224
+         |  UE: State = NR_RRC_CONNECTED                              |   ue.log L130
+         |--------- (8)  RRCSetupComplete [309.0] (SRB1, txId 1) --->|   pcap frame 2639, ue.log L133, gnb.log L224
+         |  (9) RRC_CONNECTED on both ends                            |   ue.log L130, gnb.log L224
 ```
 
 </details>
 
 | # | Event | Direction | Evidence |
 |---|---|---|---|
-| 1 | LEO channel, propagation delay, Doppler | channel (both links) | UE L70/L75 (600 km), L78 (20 ms), L86 (18.885 ms, 57.341 kHz); gNB L118–L126 |
-| 2 | Cell search / initial synchronization | UE (on DL) | UE L99 (PCI 0) |
-| 3 | MIB, SIB1, SIB19 | gNB → UE (broadcast) | WS #1, #2, #2592; UE L104, L111, L114 |
-| 4 | Msg1 PRACH | UE → gNB | #1: UE L117 (no RAR, L118); #2: UE L120, gNB L208, WS #2609 |
-| 5 | Msg2 RAR | gNB → UE | WS #2610; UE L124; gNB L211 |
-| 6 | Msg3 RRCSetupRequest | UE → gNB | WS #2617; UE L126; gNB L212 |
-| 7 | Msg4 RRCSetup / Contention Resolution | gNB → UE | WS #2618; UE L127–L128; gNB L220 |
-| 8 | RRCSetupComplete | UE → gNB | WS #2639; UE L133; gNB L224 |
-| 9 | `NR_RRC_CONNECTED` | state (UE, then gNB) | UE L130; gNB L224 |
+| 1 | LEO channel, propagation delay, Doppler | channel (both links) | `Lab6-NTN-ue.log` line 70/75 (600 km), line 78 (20 ms), line 86 (18.885 ms, 57.341 kHz)<br>`Lab6-NTN-gnb.log` lines 118–126 |
+| 2 | Cell search / initial synchronization | UE (on DL) | `Lab6-NTN-ue.log` line 99 (PCI 0) |
+| 3 | MIB, SIB1, SIB19 | gNB → UE (broadcast) | `Lab6-NTN-macnr.pcap` frame 1 (MIB), frame 2 (SIB1), frame 2592 (SIB19)<br>`Lab6-NTN-ue.log` line 104 (SIB1), line 111 (SIB19), line 114 (NTN TA) |
+| 4 | Msg1 PRACH | UE → gNB | PRACH #1: `Lab6-NTN-ue.log` line 117 (sent), line 118 (no RAR)<br>PRACH #2: `Lab6-NTN-ue.log` line 120; `Lab6-NTN-macnr.pcap` frame 2609; `Lab6-NTN-gnb.log` line 208 |
+| 5 | Msg2 RAR | gNB → UE | `Lab6-NTN-macnr.pcap` frame 2610<br>`Lab6-NTN-ue.log` line 124<br>`Lab6-NTN-gnb.log` line 211 |
+| 6 | Msg3 RRCSetupRequest | UE → gNB | `Lab6-NTN-macnr.pcap` frame 2617<br>`Lab6-NTN-ue.log` line 126<br>`Lab6-NTN-gnb.log` line 212 |
+| 7 | Msg4 RRCSetup / Contention Resolution | gNB → UE | `Lab6-NTN-macnr.pcap` frame 2618<br>`Lab6-NTN-ue.log` lines 127–128<br>`Lab6-NTN-gnb.log` line 220 |
+| 8 | RRCSetupComplete | UE → gNB | `Lab6-NTN-macnr.pcap` frame 2639<br>`Lab6-NTN-ue.log` line 133<br>`Lab6-NTN-gnb.log` line 224 |
+| 9 | `NR_RRC_CONNECTED` | state (UE, then gNB) | `Lab6-NTN-ue.log` line 130<br>`Lab6-NTN-gnb.log` line 224 |
 
 Ordering note: the UE switches to `NR_RRC_CONNECTED` as soon as it applies RRCSetup (L130), *before* it sends RRCSetupComplete (L133); the gNB considers the UE connected only when RRCSetupComplete arrives (L224). The chart shows both, with item 9 placed last as "connected on both ends".
 
@@ -457,12 +459,12 @@ Ordering note: the UE switches to `NR_RRC_CONNECTED` as soon as it applies RRCSe
 
 | Item | Lab 5 (terrestrial) | Lab 6 (NTN LEO) | Same or different | Your Lab 6 evidence |
 |---|---|---|---|---|
-| Message sequence and message names | Cell search → MIB/SIB1 → Msg1 PRACH → Msg2 RAR → Msg3 RRCSetupRequest → Msg4 RRCSetup + Contention Resolution → RRCSetupComplete | Identical messages with identical names and directions (UL-CCCH RRCSetupRequest, DL-CCCH RRCSetup, UL-DCCH RRCSetupComplete) | **Same** | WS #2609 → #2610 → #2617 → #2618 → #2639; UE L120, L124, L126, L127–L128, L133 |
-| System information the UE must read | MIB + SIB1 (SIB1 holds the RACH configuration) before RA | MIB + SIB1 **+ SIB19** (`ntn-Config-r17`); the UE starts RA only after SIB19 is decoded and the NTN timing computed | **Different** | WS #1, #2, #2592; UE L104 (SIB1) → L111 (SIB19) → L114 (TA computed) → L115 (`Initialization of 4-Step CBRA`) |
-| Timing relationship between Msg2 and Msg3 | RAR 554.10 → Msg3 554.19: **9 slots × 0.5 ms = 4.5 ms** (K2 + Δ only) | RAR 288.1 → Msg3 292.9: **48 slots × 1 ms = 48 ms** = normal K2/Δ (≈ 8 slots) + **cellSpecificKoffset 40** | **Different** | WS #2610 (SFN 288 slot 1), #2617 (SFN 292 slot 9); UE L124, L126; gNB L210 `Msg3 scheduled at 292.9 (288.1 TDA 0)`; SIB19 `cellSpecificKoffset-r17: 40`; UE L114 `k_offset = 40` |
-| Number of Msg1 transmissions | **1** (preamble 16 at 553.19) | **2** (preamble 33 at 273.4 not answered; preamble 53 at 287.4 successful); gNB detected only the second | **Different** (outcome of this run, not a new procedure) | UE L117/L118/L120; WS #2609 is the only `RACH Preamble chosen`; gNB L208 is the only `Initiating RA` |
-| Source of the timing advance | **gNB closed-loop**: gNB measures the preamble arrival time and sends TA in the RAR (0 here because rfsim had no delay) | **UE open-loop pre-compensation** from SIB19 (`ta-Common` + service-link delay from ephemeris and UE position + drift, kept up to date by `--autonomous-ta`): 37.648 ms; the RAR TA (= 0) only corrects the small residual | **Different** | WS #2592 `ta-Info-r17`, `ephemerisInfo-r17`; UE L114 `total_ta_ms = 37.648394 ms … computed timing_advance = 289108 samples`; WS #2610 `Timing Advance: 0`; gNB L208 `delay 0`, L211 `timing_offset = 0` |
-| Final RRC state | `RRC_CONNECTED` | `NR_RRC_CONNECTED` (UE) / `RRC_CONNECTED reached` (gNB) | **Same** | UE L130; gNB L224; WS #2639 |
+| Message sequence and message names | Cell search → MIB/SIB1 → Msg1 PRACH → Msg2 RAR → Msg3 RRCSetupRequest → Msg4 RRCSetup + Contention Resolution → RRCSetupComplete | Identical messages with identical names and directions (UL-CCCH RRCSetupRequest, DL-CCCH RRCSetup, UL-DCCH RRCSetupComplete) | **Same** | `Lab6-NTN-macnr.pcap` frames 2609 → 2610 → 2617 → 2618 → 2639<br>`Lab6-NTN-ue.log` lines 120, 124, 126, 127–128, 133 |
+| System information the UE must read | MIB + SIB1 (SIB1 holds the RACH configuration) before RA | MIB + SIB1 **+ SIB19** (`ntn-Config-r17`); the UE starts RA only after SIB19 is decoded and the NTN timing computed | **Different** | `Lab6-NTN-macnr.pcap` frame 1 (MIB), frame 2 (SIB1), frame 2592 (SIB19)<br>`Lab6-NTN-ue.log` line 104 (SIB1) → line 111 (SIB19) → line 114 (TA computed) → line 115 (`Initialization of 4-Step CBRA`) |
+| Timing relationship between Msg2 and Msg3 | RAR 554.10 → Msg3 554.19: **9 slots × 0.5 ms = 4.5 ms** (K2 + Δ only) | RAR 288.1 → Msg3 292.9: **48 slots × 1 ms = 48 ms** = normal K2/Δ (≈ 8 slots) + **cellSpecificKoffset 40** | **Different** | `Lab6-NTN-macnr.pcap` frame 2610 (SFN 288 slot 1) → frame 2617 (SFN 292 slot 9); frame 2592 `cellSpecificKoffset-r17: 40`<br>`Lab6-NTN-ue.log` line 124 → line 126; line 114 `k_offset = 40`<br>`Lab6-NTN-gnb.log` line 210 `Msg3 scheduled at 292.9 (288.1 TDA 0)` |
+| Number of Msg1 transmissions | **1** (preamble 16 at 553.19) | **2** (preamble 33 at 273.4 not answered; preamble 53 at 287.4 successful); gNB detected only the second | **Different** (outcome of this run, not a new procedure) | `Lab6-NTN-ue.log` lines 117, 118, 120 (two PRACH, first without RAR)<br>`Lab6-NTN-macnr.pcap` frame 2609 is the only `RACH Preamble chosen`<br>`Lab6-NTN-gnb.log` line 208 is the only `Initiating RA` |
+| Source of the timing advance | **gNB closed-loop**: gNB measures the preamble arrival time and sends TA in the RAR (0 here because rfsim had no delay) | **UE open-loop pre-compensation** from SIB19 (`ta-Common` + service-link delay from ephemeris and UE position + drift, kept up to date by `--autonomous-ta`): 37.648 ms; the RAR TA (= 0) only corrects the small residual | **Different** | `Lab6-NTN-macnr.pcap` frame 2592 `ta-Info-r17`, `ephemerisInfo-r17`; frame 2610 `Timing Advance: 0`<br>`Lab6-NTN-ue.log` line 114 `total_ta_ms = 37.648394 ms … computed timing_advance = 289108 samples`<br>`Lab6-NTN-gnb.log` line 208 `delay 0`, line 211 `timing_offset = 0` |
+| Final RRC state | `RRC_CONNECTED` | `NR_RRC_CONNECTED` (UE) / `RRC_CONNECTED reached` (gNB) | **Same** | `Lab6-NTN-ue.log` line 130<br>`Lab6-NTN-gnb.log` line 224<br>`Lab6-NTN-macnr.pcap` frame 2639 |
 
 ### Step 3: Separate protocol differences from parameter differences — 5 points
 
